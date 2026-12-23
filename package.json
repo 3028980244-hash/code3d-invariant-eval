@@ -1,0 +1,24 @@
+{
+  "name": "code3d-invariant-eval",
+  "version": "1.0.0",
+  "description": "Sub-minute deterministic geometric, kinematic, dynamical, and headless CDP verification harness for code-generated 3D rigged GLB characters and real-time interactive simulations.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Qiyuan Wang <qiyuan@qiyuanwang.dpdns.org>",
+  "scripts": {
+    "verify": "node scripts/run-all.mjs",
+    "verify:head": "node validators/01-head-closure.mjs",
+    "verify:knees": "node validators/02-knee-kinematics.mjs",
+    "verify:expressions": "node validators/03-expressions-immutability.mjs",
+    "verify:physics": "node validators/04-secondary-physics.mjs",
+    "verify:drop": "node validators/05-drop-impact.mjs",
+    "verify:chains": "node validators/06-chain-settling.mjs",
+    "verify:skinning": "node validators/07-articulated-skinning.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
