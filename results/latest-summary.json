@@ -1,0 +1,53 @@
+{
+  "suite": "code3d-invariant-eval",
+  "timestamp": "2026-12-23T09:05:30.664Z",
+  "nodeVersion": "v24.21.0",
+  "passedCount": 7,
+  "totalCount": 7,
+  "allPassed": true,
+  "totalDurationMs": 5294,
+  "runs": [
+    {
+      "validator": "validators/01-head-closure.mjs",
+      "pass": true,
+      "durationMs": 298,
+      "output": "{\"validator\":\"01-head-closure\",\"samples\":315,\"toleranceModelUnits\":0.00001,\"missingCount\":0,\"missing\":[],\"pass\":true,\"scope\":\"Exported skinned Head underside: 63 neck/collar footprint raycasts x 5 extreme head pitch/yaw poses\"}"
+    },
+    {
+      "validator": "validators/02-knee-kinematics.mjs",
+      "pass": true,
+      "durationMs": 307,
+      "output": "{\"validator\":\"02-knee-kinematics\",\"samples\":484,\"toleranceModelUnits\":0.000001,\"forwardBends\":0,\"pass\":true,\"scope\":\"Thigh-local knee hinge invariant (ankle.z <= knee.z + 1e-6) across Rig_Test clip and synthetic gait sweep\"}"
+    },
+    {
+      "validator": "validators/03-expressions-immutability.mjs",
+      "pass": true,
+      "durationMs": 273,
+      "output": "{\"validator\":\"03-expressions-immutability\",\"pass\":true,\"immutableMeshesVerified\":35,\"blinkFps\":[30,60,144]}"
+    },
+    {
+      "validator": "validators/04-secondary-physics.mjs",
+      "pass": true,
+      "durationMs": 764,
+      "output": "{\"validator\":\"04-secondary-physics\",\"pass\":true,\"collisionRecovered\":true,\"fpsSummary\":[{\"fps\":30,\"maxLag\":0.038,\"maxLengthError\":3.3306690738754696e-16,\"pass\":true},{\"fps\":60,\"maxLag\":0.038,\"maxLengthError\":2.7755575615628914e-16,\"pass\":true},{\"fps\":144,\"maxLag\":0.038,\"maxLengthError\":2.7755575615628914e-16,\"pass\":true}]}"
+    },
+    {
+      "validator": "validators/05-drop-impact.mjs",
+      "pass": true,
+      "durationMs": 2410,
+      "output": "{\"validator\":\"05-drop-impact\",\"scenarios\":18,\"passed\":18,\"pass\":true}"
+    },
+    {
+      "validator": "validators/06-chain-settling.mjs",
+      "pass": true,
+      "durationMs": 523,
+      "output": "{\"validator\":\"06-chain-settling\",\"chainCount\":14,\"whiteHighlightVertices\":8,\"pass\":true}"
+    },
+    {
+      "validator": "validators/07-articulated-skinning.mjs",
+      "pass": true,
+      "durationMs": 717,
+      "output": "{\"validator\":\"07-articulated-skinning\",\"pass\":true,\"fpsSummary\":[{\"fps\":30,\"rootError\":0,\"teleport\":true,\"pass\":true},{\"fps\":60,\"rootError\":0,\"teleport\":true,\"pass\":true},{\"fps\":144,\"rootError\":0,\"teleport\":true,\"pass\":true}]}"
+    }
+  ]
+}
